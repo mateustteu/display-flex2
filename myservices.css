@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+header{
+   display: flex;
+   flex-direction: column;
+   position: sticky;
+   top: 0;
+   height: 100vh;
+   width: 20%;
+   padding-top: 50px;
+   padding-bottom: 40px;
+   padding-left: 3px;
+   padding-right: 50px;
+   background-color: #eceaea;
+}
+.img1{
+    border-radius: 100px;
+    height: 160px;
+    width: 160px;
+object-fit: cover;
+}
+body{
+    display: flex;
+    
+}
+ul{
+    list-style: none;
+    
+}
+li{
+    line-height: 50px;
+    text-align: center;
+   
+}
+
+.animaçao{
+    line-height: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgba(0, 0,0,.7);
+}
+a{
+   text-decoration: none;
+   color: gray;
+}
+a:hover{
+    transition: all 0.3s ease;
+    color: rgba(0, 0,0,1);
+    text-decoration: underline;
+}
+#home{
+    color: rgba(0, 0,0,1);
+    text-decoration: underline;
+}
+input{
+    width: 120%;
+    height: 50px;
+    border: #747373;
+}
+h3{
+    color: black;
+    text-align: center;
+}
+.caixa{
+    font-size: 17px; 
+ position: absolute;
+ top: 850px;
+ left: 100px;
+    color: rgba(0, 0, 0, 0.6);
+    
+}
+#home{
+    color: rgba(0, 0,0,1);
+    text-decoration: underline;
+}
+.collection{
+    background-color: #ccb78f ;
+    width: 100%;
+    height: 200px; 
+    
+}
+h1{
+    font-size: 40px;
+    position: absolute;
+    top: 70px;
+    left: 600px;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #ccb78f;
+    
+}
+.phome{
+    position: absolute;
+    top: 50px;
+    left: 600px;
+    line-height: 2;
+    color: #5c5a5a;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 17px;
+    z-index: 9;
+    
+}
+.principal{
+  margin-top: 205px;
+   display: flex;
+   flex-wrap: wrap;
+   text-align: center;
+   margin-left: 180px;
+margin-top: 350px;
+
+}
+.textos{
+    width: 400px;
+    line-height: 1.5;
+    text-align: start;
+    margin-bottom: 100px;
+}
+.imagens{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  background:#e2e0e0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:25px;
+  margin-left: 0px;
+}
+.imagens img{
+  width:40px;
+}
+.textos h4{
+  font-size:34px;
+  margin-bottom:20px;
+  color:#222;
+  font-size: 20px;
+}
+.textos p{
+  font-size:15px;
+  line-height:1.5;
+  color:#8a8a8a;
+}
+footer{
+    margin-left: 20px;
+    background-color: #242423;
+    padding: 84px 0px;
+}
+.principal1{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px 150px;
+}
+h2{
+    color: white;
+}
+.principal h2{
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.div11{
+    width: 30%;
+}
+.div11 img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.div11 h2{
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.divdasimg{
+    height: 200px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.div12{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+.nome{
+    color: black;
+}
+.div12 ul{
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+    list-style: none;
+    text-align: start;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 0;
+}
+.div12 ul li{
+    text-align: start;
+    margin-bottom: 10px;
+}
+.span{
+    margin-left: 215px;
+    color: white;
+}
+.span1{
+    margin-left: 235px;
+    color: white;
+}
+.span2{
+    margin-left: 240px;
+    color: white;
+}
+.span3{
+    margin-left: 260px;
+    color: white;
+}
+.div12 hr{
+    border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+.div12 h2{
+    margin-bottom: 40px;
+}
+.div13{
+    width: 30%;
+    margin-left: 5%;
+}
+.conteudodiv13{
+    display: flex;
+    flex-wrap: wrap;
+    height: 10px;
+    margin-bottom: 50px;
+}
+.spanespecial{
+    color: white;
+}
+.textodiv13{
+    font-size: 14px;
+    margin-left: 10%;
+    width: 60%;
+    color: rgba(255, 255, 255, 0.5);
+    font-family: "Montserrat", sans-serif;
+    margin-right: 0%;
+}

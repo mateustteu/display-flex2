@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+header{
+   display: flex;
+   flex-direction: column;
+   position: sticky;
+   top: 0;
+   height: 100vh;
+   width: 20%;
+   padding-top: 50px;
+   padding-bottom: 40px;
+   padding-left: 3px;
+   padding-right: 50px;
+   background-color: #eceaea;
+}
+.caixa{
+    font-size: 17px; 
+    position: absolute;
+    top: 850px;
+    left: 100px;
+    color: rgba(0, 0, 0, 0.6);
+    
+}
+input{
+    width: 120%;
+    height: 50px;
+    border: #747373;
+}
+h3{
+    color: black;
+    text-align: center;
+}
+.img1{
+    border-radius: 100px;
+    height: 160px;
+    width: 160px;
+    object-fit: cover;
+}
+body{
+    display: flex;
+    flex-wrap: wrap;
+}
+ul{
+    list-style: none;
+    
+}
+li{
+    line-height: 50px;
+    text-align: center;
+   
+}
+.sla{
+    text-decoration: underline;
+}
+.animaçao{
+    line-height: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgba(0, 0,0,.7);
+    
+}
+a{
+   text-decoration: none;
+   color: gray;
+}
+a:hover{
+    transition: all 0.3s ease;
+    color: rgba(0, 0,0,1);
+    text-decoration: underline;
+}
+#home{
+    color: black;
+    text-decoration: underline;
+}
+.collection{
+    background-color: #ccb78f ;
+    width: 80%;
+    height: 205px;
+    
+  
+}
+h1{
+    font-size: 40px;
+    position: absolute;
+    top: 70px;
+    left: 600px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+.collection p{
+    position: absolute;
+    top: 50px;
+    left: 600px;
+
+}
+.image_3{
+    width: 30%;
+    height:250px;
+    object-fit: cover;
+    margin-left: 2%;
+    margin-top: 2%;
+   
+}
+.image_3:hover{
+    filter: brightness(30%);
+    transition: 0.5s;
+}
+.imgs{
+   margin-top: 205px;
+   display: flex;
+   flex-wrap: wrap;
+   text-align: center;
+}
+footer{
+    width: 80%;
+    margin-left: 20%;
+    background-color: #242423;
+    padding: 84px 0px;
+    margin-top: 450px;
+}
+.div1{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px 150px;
+}
+.div1 h2{
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.div11{
+    width: 30%;
+}
+.div11 img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.div11 h2{
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.images{
+    height: 200px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.div12{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+.div12 ul{
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+    list-style: none;
+    text-align: start;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 0;
+}
+.div12 ul li{
+    text-align: start;
+    margin-bottom: 10px;
+}
+.span{
+    margin-left: 215px;
+    color: white;
+}
+.span1{
+    margin-left: 235px;
+    color: white;
+}
+.span2{
+    margin-left: 240px;
+    color: white;
+}
+.span3{
+    margin-left: 260px;
+    color: white;
+}
+.div12 hr{
+    border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+.div12 h2{
+    margin-bottom: 40px;
+}
+.div13{
+    width: 30%;
+    margin-left: 5%;
+}
+.conteudodiv13{
+    display: flex;
+    flex-wrap: wrap;
+    height: 10px;
+    margin-bottom: 50px;
+}
+.spanespecial{
+    color: white;
+}
+.textodiv13{
+    font-size: 14px;
+    margin-left: 10%;
+    width: 60%;
+    color: rgba(255, 255, 255, 0.5);
+    font-family: "Montserrat", sans-serif;
+    margin-right: 0%;
+}
+
